@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+clinical_ops.db
+.pytest_cache/
+tmp/
+
